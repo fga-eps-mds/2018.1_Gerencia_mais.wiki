@@ -17,7 +17,7 @@
 |Matricula|Nome|username|
 |---------|---------|---------------|
 150007329|Caio Gabriel Araújo Medeiros|[CaioGabrielAraujo](https://github.com/CaioGabrielAraujo)
-140168192|Eduardo Junio Veloso (devops)|[Eduardojvr](https://github.com/Eduardojvr)
+140168192|Eduardo Júnio Veloso Rodrigues(devops)|[Eduardojvr](https://github.com/Eduardojvr)
 150012934|João Gabriel Saliba Ribeiro|[Joaosaliba](https://github.com/Joaosaliba)
 100120181|Rafael Bragança|[rafaelbrg](https://github.com/rafaelbrg)
 130136026|Ulysses Bernard Mendes Lara|[ulyssesBML](https://github.com/ulyssesBML)
