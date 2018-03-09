@@ -1,6 +1,6 @@
 # Gestão de Internações cirúrgicas 
 
-### Equine:
+### Equipe:
 
 **Equipe de MDS**
 
