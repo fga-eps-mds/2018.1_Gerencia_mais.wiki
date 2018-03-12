@@ -44,7 +44,7 @@ no projeto. Sendo esses dojos:
 
 |Issue|Nome|Responsável|
 |----|-----|------------------|
-|[#12](https://github.com/fga-gpp-mds/2018.1-Grupo9/issues/12)|Aula de Docker|Eduardo Junior|
+|[#12](https://github.com/fga-gpp-mds/2018.1-Grupo9/issues/12)|Aula de Docker|Eduardo Júnio|
 |[#13](https://github.com/fga-gpp-mds/2018.1-Grupo9/issues/13)|Aula de python/OO|Ulysses Lara|
 |[#14](https://github.com/fga-gpp-mds/2018.1-Grupo9/issues/14)|Aula sobre Scrum|Ulysses Lara|
 |[#15](https://github.com/fga-gpp-mds/2018.1-Grupo9/issues/15)|Aula sobre django/react|Rafael Bragança|
