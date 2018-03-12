@@ -1,7 +1,8 @@
 ## Resumo da Sprint
 
-### Criação da equipe
+## 1 - Criação da equipe
 
+| | |
 * Equipe de MDS
 
 |Matrícula|Nome|username|
@@ -23,21 +24,24 @@
 |130136026|Ulysses Bernard Mendes Lara|[ulyssesBML](https://github.com/ulyssesBML)
 
 
-### Escolha do Projeto
+## 1 - Escolha do Projeto
 
+| | |
 A escolha do projeto foi realizada através de propostas elaboradas
 pelos membros do grupo onde a preferencia foi, Gestão de Leitos BI, Gestão de Internações cirúrgicas e
 Dr. Down onde foi decidido pela professora Carla que o grupo iria realizar o projeto de ***Gestão de Internações cirúrgica*** .
 
-### Coleta de dados da equipe
+## 2 - Coleta de dados da equipe
 
+| | |
 Para se ter um conhecimento inicial da equipe foi elaborada planilhas na plataforma do Google Drive. Sendo elas:
 * [Quadro de conhecimento.](https://docs.google.com/spreadsheets/d/1fNQmOeoAltHpSGarwxmZBXuMAbLzR_Fa2ekMhY0nggQ/edit#gid=1936616833)
 * [Quadro de disponibilidade.](https://docs.google.com/spreadsheets/d/1dSie2oFdQXGltc_yiEvS-KziUV7vOhFRKDMaLQSLfJ0/edit#gid=603157261)
 * [Quadro de horas trabalhadas.]()
 
-### Instruções e aplicação de Dojos
+## 3 -Instruções e aplicação de Dojos
 
+| | |
 Com as informações obtidas através do quadro de conhecimento foi planejado e executado
 dojos para equipe de MDS sobre possíveis ferramentas utilizadas
 no projeto. Sendo esses dojos:
