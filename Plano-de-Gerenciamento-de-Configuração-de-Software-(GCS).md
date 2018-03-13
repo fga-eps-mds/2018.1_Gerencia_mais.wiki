@@ -39,7 +39,7 @@ O identificação do documento deve ser igual ao título do documento.</p>
 
 ### 2.5. Branches
 
-<p align="justify">O sistema de branch do projeto será feito a partir de quatro principais tipos de branch sendo que elas devem possuir apenas uma instância no projeto com exceção das branchs de features :</p>
+<p align="justify">O sistema de branch do projeto será feito a partir de quatro principais tipos de branch sendo que elas devem possuir apenas uma instância no projeto com exceção das branchs de features. </p>
 
 * **Master** 
 
