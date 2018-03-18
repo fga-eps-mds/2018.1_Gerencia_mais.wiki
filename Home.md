@@ -2,7 +2,7 @@
 
 ## 🔵  Equipe
 
-**MDS**
+**- MDS**
 
 |Matrícula|Nome|GitHub|Papel
 |---------|---------|---------------|--------
@@ -12,7 +12,7 @@
 16/0127891|João Vitor de Moura Rosa Silva|[hiluluk](https://github.com/hiluluk) | Developer
 16/0019401|Victor Hugo Dias coelho|[victorhdcoelho](https://github.com/victorhdcoelho)| Developer
 
-**GPP**
+**- GPP**
 
 |Matrícula|Nome|GitHub|Papel
 |---------|---------|---------------|------------
