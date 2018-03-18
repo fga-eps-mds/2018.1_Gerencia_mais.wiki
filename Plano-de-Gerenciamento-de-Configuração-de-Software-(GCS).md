@@ -79,10 +79,11 @@ As Issues criadas devem seguir o seguinte padrão:
 
 ### 3.2. Milestones
 
-<p align="justify">As milestones serão utilizadas como container de issues. Nelas devem ser agrupadas issues que possuem características em comum como funcionalidade, sprint ou tema.
+<p align="justify">As milestones serão utilizadas como container de issues. Nelas devem ser agrupadas issues que possuem características em comum como funcionalidade, sprint ou tema.        
 A estrutura da milestone criada deve possuir os seguintes aspectos:
-* Nomes significativos de acordo com objetivo.
-* Descrição condizentes ao objetivo da milestone, especificando os impactos dela no projeto.
+         
+* Nomes significativos de acordo com objetivo.                           
+* Descrição condizentes ao objetivo da milestone, especificando os impactos dela no projeto.        
 </p>
 
 ##  4. Commits
