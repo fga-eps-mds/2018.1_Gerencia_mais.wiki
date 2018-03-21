@@ -21,6 +21,33 @@
  
 ----
 ### MDS
+
+* Documento de Visão
+* Documento de Arquitetura
+* Especificação de Casos de Uso
+* Especificação de Casos de Teste
+* Regras de Negócio
+* Folhas de Estilo
+* Protótipos
+
 ----
 ### EPS
-----
+
+* Termo de Abertura do Projeto
+* Plano de Gerenciamento de Configuração de Software
+    * Configuração do ambiente de desenvolvimento
+* Plano de Treinamento
+    * Ata de Treinamento
+* Plano de Gerenciamento de Comunicação
+    * Atas de Reunião
+* Plano de Gerenciamento de Custo
+    * Estimativa de Custo
+* Plano de Gerenciamento de Tempo
+    * Atividades programadas
+* Plano de Gerenciamento de Qualidade
+    * Medição e Análise
+* Plano de Gerenciamento de Recursos Humanos
+* Plano de Gerenciamento de Requisitos
+    * Requisitos Elicitados
+* Plano de Gerenciamento de Riscos
+   * Riscos
