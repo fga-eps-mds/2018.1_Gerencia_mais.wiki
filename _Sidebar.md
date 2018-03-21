@@ -34,6 +34,7 @@
 ### EPS
 
 * [Termo de Abertura do Projeto]()
+* [Estrutura Analítica do Projeto]()
 * [Plano de Gerenciamento de Configuração de Software]()
     * [Configuração do ambiente de desenvolvimento]()
 * [Plano de Treinamento]()
