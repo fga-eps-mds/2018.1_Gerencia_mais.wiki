@@ -22,7 +22,7 @@
 ----
 ### MDS
 
-* [Documento de Visão]()
+* [Documento de Visão](https://github.com/fga-gpp-mds/2018.1_Gestao_de_Internacoes_Cirurgicas_GIC/blob/docs/docs/documentos/Documento_de_Visao.md)
 * [Documento de Arquitetura]()
 * [Especificação de Casos de Uso]()
 * [Especificação de Casos de Teste]()
