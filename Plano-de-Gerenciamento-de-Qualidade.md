@@ -57,12 +57,12 @@ IMAGEM
 #### 4.1  Ferramentas 
 
 
-<p> **flake8**: avalia se boas técnicas de programação da comunidade Python estão sendo aplicadas, analisa erros lógicos, e análise ciclomática </p>
-<p> **codeclimate:** ferramenta de análise  estática de código, tendo uso apontado para análise de duplicação de código, complexidade e segurança.</p>
-<p> **pytest:** ferramenta para teste </p>
-<p> **radon:** complexidade ciclomática</p>
-<p> **duplication:** duplicação de código</p>
-<p> **Django-coverage:** ferramenta para análise de cobertura de código</p>
+<p> flake8: avalia se boas técnicas de programação da comunidade Python estão sendo aplicadas, analisa erros lógicos, e análise ciclomática </p>
+<p> codeclimate: ferramenta de análise  estática de código, tendo uso apontado para análise de duplicação de código, complexidade e segurança.</p>
+<p> pytest: ferramenta para teste </p>
+<p> radon: complexidade ciclomática</p>
+<p> duplication: duplicação de código</p>
+<p> Django-coverage: ferramenta para análise de cobertura de código</p>
 
 ### 5. Referências 
 <p>Engenharia de Software - 5ª Edição. Roger S. Pressman. Ano: 2002</p>
