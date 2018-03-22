@@ -57,16 +57,16 @@ IMAGEM
 #### 4.1  Ferramentas 
 
 
-**flake8**: avalia se boas técnicas de programação da comunidade Python estão sendo aplicadas, analisa erros lógicos, e análise ciclomática
-**codeclimate:** ferramenta de análise  estática de código, tendo uso apontado para análise de duplicação de código, complexidade e segurança.
-**pytest:** ferramenta para teste 
-**radon:** complexidade ciclomática
-**duplication:** duplicação de código
-**Django-coverage:** ferramenta para análise de cobertura de código
+<p>**flake8**: avalia se boas técnicas de programação da comunidade Python estão sendo aplicadas, analisa erros lógicos, e análise ciclomática </p>
+<p>**codeclimate:** ferramenta de análise  estática de código, tendo uso apontado para análise de duplicação de código, complexidade e segurança.</p>
+<p>**pytest:** ferramenta para teste </p>
+<p>**radon:** complexidade ciclomática</p>
+<p>**duplication:** duplicação de código</p>
+<p>**Django-coverage:** ferramenta para análise de cobertura de código</p>
 
 ### 5. Referências 
-Engenharia de Software - 5ª Edição. Roger S. Pressman. Ano: 2002
-Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013
+<p>Engenharia de Software - 5ª Edição. Roger S. Pressman. Ano: 2002</p>
+<p>Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013</p>
 
 
 
