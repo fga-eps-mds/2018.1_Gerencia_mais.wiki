@@ -45,7 +45,7 @@
     * [Estimativa de Custo]()
 * [Plano de Gerenciamento de Tempo]()
     * [Atividades programadas]()
-* [Plano de Gerenciamento de Qualidade]()
+* [Plano de Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/2018.1_Gestao_de_Internacoes_Cirurgicas_GIC/blob/docs/docs/documentos/Plano_de_Gerenciamento_de_Qualidade.md)
     * [Medição e Análise]()
 * [Plano de Gerenciamento de Recursos Humanos]()
 * [Plano de Gerenciamento de Requisitos]()
