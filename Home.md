@@ -19,5 +19,5 @@
 15/0007329|Caio Gabriel Araújo Medeiros |[CaioGabrielAraujo](https://github.com/CaioGabrielAraujo)| Devops
 14/0168192|Eduardo Júnio Veloso Rodrigues |[Eduardojvr](https://github.com/Eduardojvr) | Devops
 15/0012934|João Gabriel Saliba Ribeiro|[Joaosaliba](https://github.com/Joaosaliba)
-15/0120181|Rafael Bragança |[rafaelbrg](https://github.com/rafaelbrg) | Arquitetura
+10/0120181|Rafael Bragança |[rafaelbrg](https://github.com/rafaelbrg) | Arquitetura
 13/0136026|Ulysses Bernard Mendes Lara|[ulyssesBML](https://github.com/ulyssesBML) | Scrum
